@@ -82,6 +82,6 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/Krafting/semantik-gtk
-        tag: 1.8.1
-        commit: 3bed19c80b2255590785dc2283bb4c7ea60ac219
+        tag: 1.9.2
+        commit: 26fa543a286cdcb16857cac5063b6242350eca95
         x-checker-data: {type: git, tag-pattern: '^([\d.]+)$'}
